@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Provisioned Household | My Library</title>
+<meta property="og:title" content="The Provisioned Household | My Library">
+<meta property="og:site_name" content="Provision House">
+<meta property="og:description" content="Bible study worksheets from The Provisioned Household. Join Vanessa's list to open her Library.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.provisionhouse.org/tph">
+<meta name="description" content="Bible study worksheets from The Provisioned Household. Join Vanessa's list to open her Library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14213d; --navy-2:#1d2f55; --gold:#C59B27; --gold-ink:#7a5d0e; --cream:#F5EFE0; --paper:#ffffff; --ink:#1b2333; --mute:#4c566b; --line:#d5dceb;
+  --display:'Cormorant Garamond',Georgia,'Times New Roman',serif; --body:'Jost','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:18px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.08;text-wrap:balance}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.link{font-weight:600;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+
+.top{background:var(--navy);padding:18px 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:24px;font-weight:700;color:#fff;text-decoration:none}
+.brand span{color:var(--gold)}
+.top a.home{color:var(--cream);font-size:15px;text-decoration:none}
+.top a.home:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+
+.hero{background:var(--navy);color:#fff;padding:40px 0 64px;border-bottom:4px solid var(--gold)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.hero h1{font-size:clamp(40px,6.4vw,70px);color:#fff;margin:14px 0 20px}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--gold)}
+.hero p{font-size:20px;color:var(--cream);max-width:520px}
+
+.card{background:#fff;color:var(--ink);border-radius:10px;padding:30px 28px;border:2px solid var(--gold)}
+.card h2{font-size:32px;color:var(--navy);margin-bottom:8px}
+.card p.lead{font-size:17px;color:var(--mute);margin-bottom:18px}
+.card small{display:block;color:var(--mute);font-size:14px;margin-top:14px}
+
+.inside{padding:64px 0}
+.inside h2{font-size:clamp(32px,4.6vw,46px);color:var(--navy);margin:10px 0 28px}
+.inside .kicker{color:var(--gold-ink)}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.list div{padding:20px 0;border-top:1px solid var(--line)}
+.list h3{font-size:26px;color:var(--navy);margin-bottom:4px}
+.list p{color:var(--mute);font-size:17px}
+
+.me{background:var(--cream);padding:56px 0}
+.me .wrap{max-width:760px}
+.me h2{font-size:clamp(30px,4.2vw,42px);color:var(--navy);margin:10px 0 16px}
+.me .kicker{color:var(--gold-ink)}
+.me p{margin-bottom:14px}
+
+.again{padding:56px 0 72px;text-align:left}
+.again .wrap{max-width:620px}
+.again h2{font-size:clamp(30px,4.2vw,40px);color:var(--navy);margin-bottom:18px}
+
+footer{background:var(--navy);color:var(--cream);padding:28px 0;font-size:15px}
+footer .wrap{display:flex;gap:8px 22px;flex-wrap:wrap}
+
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .list{grid-template-columns:1fr}
+}
+
+/* MailerLite signup form, matched to this page */
+.signup .ml-embedded{width:100%}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper,.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper.embedForm{background:transparent!important;max-width:100%!important;width:100%!important;border-radius:0!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody,.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-successBody{padding:0!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent{display:none!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent .ml-form-fieldRow input.form-control{font-family:var(--body)!important;font-size:18px!important;height:52px!important;padding:0 16px!important;border:2px solid var(--line)!important;border-radius:6px!important;color:var(--ink)!important;background:#fff!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent .ml-form-fieldRow input.form-control:focus{border-color:var(--navy)!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary{font-family:var(--body)!important;font-size:17px!important;font-weight:600!important;height:52px!important;background-color:var(--navy)!important;border:2px solid var(--navy)!important;color:#fff!important;border-radius:6px!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover{background-color:var(--navy-2)!important;border-color:var(--navy-2)!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4{font-family:var(--display)!important;font-size:30px!important;font-weight:600!important;color:var(--navy)!important;margin:0 0 8px!important;text-align:left!important}
+.signup .ml-form-embedContainer.ml-subscribe-form .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p{font-family:var(--body)!important;font-size:18px!important;color:var(--ink)!important;text-align:left!important}
+</style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2796566');
+</script>
+<!-- End MailerLite Universal -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Provision <span>House</span></a>
+    <a class="home" href="/">Everything I offer &rarr;</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">The Provisioned Household</div>
+      <h1>Understand your Bible <em>for yourself.</em></h1>
+      <p>You watched the study. Now you can do it on your own. My Library has the worksheets I use, with the steps written out plainly, so you know where to start with any passage.</p>
+    </div>
+    <div class="card signup" id="join">
+      <h2>Open my Library</h2>
+      <p class="lead">Join my list, and you'll get all of my worksheets at no cost to you.</p>
+      <div class="ml-embedded" data-form="X3vPTU"></div>
+      <noscript><p>Please turn on JavaScript to join the list.</p></noscript>
+      <small>Your Library link comes to you by email. You can stop the emails at any time.</small>
+    </div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="wrap">
+    <div class="kicker">What is in my Library</div>
+    <h2>Bible study worksheets you can print and use</h2>
+    <div class="list">
+      <div><h3>How to Understand a Bible Verse</h3><p>Pick one verse and work through it step by step, so you know you understood it.</p></div>
+      <div><h3>How to Study a Bible Passage</h3><p>The whole process from the beginning, worked through with Luke 17 and the ten who were healed.</p></div>
+      <div><h3>Who Was It Written To?</h3><p>Find out who was speaking, who was listening and why, before you decide what a verse means.</p></div>
+      <div><h3>The Jar That Never Ran Out</h3><p>A practice study of 1 Kings 17 and the widow's jar, with the words from the passage worked out.</p></div>
+      <div><h3>Laying It Down</h3><p>When something is weighing on you, this page walks you through giving it to God.</p></div>
+      <div><h3>Blank Word Cards</h3><p>Write the Hebrew or Greek word, what it means and where you found it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="me">
+  <div class="wrap">
+    <div class="kicker">A little about me</div>
+    <h2>I'm Vanessa.</h2>
+    <p>For a long time I wanted to study the Bible, and I did not know how. Teachers would skip the steps I needed most. So I learned them one at a time, and now I teach them on The Provisioned Household.</p>
+    <p>Every worksheet in my Library comes from a place where I got stuck. If I struggled with it, I figured you might too.</p>
+    <p><a class="link" href="https://www.youtube.com/@TheProvisionedHousehold">Watch The Provisioned Household on YouTube</a></p>
+  </div>
+</section>
+
+<section class="again">
+  <div class="wrap">
+    <h2>Ready to start?</h2>
+    <p><a class="link" href="#join">Join my list and open my Library</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Provision House</b>
+    <span>&copy; 2026 Provision House LLC</span>
+    <span><a href="https://householdcoo.provisionhouse.org/terms.html">Terms of Use</a> &middot; <a href="https://householdcoo.provisionhouse.org/privacy.html">Privacy Policy</a></span>
+  </div>
+</footer>
+</body>
+</html>
