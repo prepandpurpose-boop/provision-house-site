@@ -161,5 +161,21 @@ ml('account', '2796566');
     <span><a href="https://householdcoo.provisionhouse.org/terms.html">Terms of Use</a> &middot; <a href="https://householdcoo.provisionhouse.org/privacy.html">Privacy Policy</a></span>
   </div>
 </footer>
+<script>
+/* Button wording for this channel: "Open my Library" */
+(function(){
+  function fix(){
+    document.querySelectorAll('.signup button.primary, .signup button[type="submit"]').forEach(function(b){
+      if(b.textContent.trim()!=='Open my Library'){b.textContent='Open my Library';}
+      b.style.setProperty('background-color','#14213d','important');
+      b.style.setProperty('border-color','#14213d','important');
+    });
+    document.querySelectorAll('.signup .ml-form-successContent h4').forEach(function(h){if(h.textContent!=='Check your email'){h.textContent='Check your email';}});
+    document.querySelectorAll('.signup .ml-form-successContent p').forEach(function(p){if(p.textContent!=='Your Library link is on its way to you.'){p.textContent='Your Library link is on its way to you.';}});
+  }
+  new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});
+  document.addEventListener('DOMContentLoaded',fix);
+})();
+</script>
 </body>
 </html>
